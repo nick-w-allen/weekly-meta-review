@@ -1,0 +1,23 @@
+{
+  "name": "weekly-meta-review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone weekly Meta campaign review app with HubSpot conversion mapping.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5177",
+    "build": "vite build",
+    "start": "node server.js",
+    "check": "node --check server.js && node --check server/config.js && node --check server/meta.js && node --check server/hubspot.js && node --check server/report.js && node --check server/storage.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^7.2.7",
+    "typescript": "^5.9.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "lucide-react": "^0.561.0",
+    "recharts": "^3.6.0"
+  },
+  "devDependencies": {}
+}
